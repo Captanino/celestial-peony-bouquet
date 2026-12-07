@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#02030a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="A Celestial Peony Bouquet" />
+    <meta property="og:description" content="Open Your Magical Bouquet" />
+    <meta name="description" content="Open Your Magical Bouquet — an interactive 3D celestial peony experience." />
+    <title>Celestial Peony Bouquet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DxMIOPSo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0Rs7isW.css">
+  </head>
+  <body>
+    <canvas id="scene-canvas" aria-label="Interactive 3D Magical Peony Bouquet"></canvas>
+
+    <!-- Minimal Opening Overlay -->
+    <div id="opening-overlay" class="opening-overlay" role="dialog" aria-modal="true">
+      <div class="opening-inner">
+        <p class="opening-eyebrow">A CELESTIAL BOUQUET</p>
+        <button id="open-bouquet-btn" class="open-btn" type="button">
+          <span class="open-btn-glow"></span>
+          <span class="open-btn-text">Open Your Magical Bouquet</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Final Romantic Message -->
+    <div id="final-message" class="final-message" aria-live="polite">
+      <p id="final-message-text" class="final-message-text"></p>
+    </div>
+
+    <!-- Audio Fallback Banner (shown only if direct local audio file cannot be accessed) -->
+    <div id="audio-fallback-bar" class="audio-fallback-bar hidden">
+      <p id="audio-fallback-hint" class="audio-fallback-hint"></p>
+      <label class="fallback-upload-btn" for="audio-file-input">
+        Select "Self Aware.mp3"
+      </label>
+      <button id="dismiss-fallback-btn" class="fallback-dismiss" type="button" aria-label="Dismiss audio prompt">
+        ×
+      </button>
+    </div>
+    <input id="audio-file-input" type="file" accept="audio/*" hidden />
+
+    <!-- Minimal Floating Controls -->
+    <div id="floating-controls" class="floating-controls hidden">
+      <button
+        id="music-toggle-btn"
+        class="control-pill"
+        type="button"
+        title="Pause or resume music"
+        aria-label="Pause or resume music"
+      >
+        <span class="sound-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="music-toggle-label" class="control-label">Pause</span>
+      </button>
+
+      <label
+        for="audio-file-input"
+        class="control-pill control-icon-only"
+        title="Choose local audio file (Self Aware.mp3)"
+        aria-label="Choose local audio file"
+      >
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+        </svg>
+      </label>
+
+      <button
+        id="replay-btn"
+        class="control-pill control-icon-only"
+        type="button"
+        title="Replay blooming choreography"
+        aria-label="Replay blooming choreography"
+      >
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+          <path d="M3 3v5h5" />
+        </svg>
+      </button>
+    </div>
+
+  </body>
+</html>
